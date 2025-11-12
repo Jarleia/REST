@@ -1,0 +1,6 @@
+//Criar a branch
+git checkout -b rest
+
+//Mesclar a branch “rest” na principal
+git checkout main
+git merge rest
